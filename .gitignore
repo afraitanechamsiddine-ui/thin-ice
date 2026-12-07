@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.vercel
+# Every dotenv file stays local. .env.example is the only one that belongs in git.
+.env*
+!.env.example
+*.log
+tsconfig.tsbuildinfo
+.DS_Store
